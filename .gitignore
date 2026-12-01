@@ -1,0 +1,9 @@
+venv/
+.env
+__pycache__/
+.pytest_cache/
+.chroma/
+data/student_profiles/*.json
+results/*.json
+results/*.md
+.streamlit/secrets.toml
